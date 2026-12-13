@@ -1,0 +1,332 @@
+.ef-root {
+  --ef-border: #dce5df;
+  --ef-ink: #172f28;
+  --ef-dim: #60736b;
+  --ef-green: #17664f;
+  container: entryform / inline-size;
+  color: var(--ef-ink);
+  font-size: 14px;
+  margin: 0;
+  width: 100%;
+  min-width: 0;
+}
+.ef-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 15px;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+.ef-root :is(button, input, select, textarea) {
+  font: inherit;
+  box-sizing: border-box;
+  margin: 0;
+  color: inherit;
+  min-width: 0;
+}
+.ef-root :is(button, select):enabled {
+  cursor: pointer;
+}
+.ef-root button:disabled {
+  opacity: 0.65;
+}
+.ef-root button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  max-width: 100%;
+  word-break: break-word;
+  background: transparent;
+  border: 0;
+  border-radius: 9px;
+  padding: 0;
+}
+.ef-root :is(input:not([type='checkbox']), select, textarea) {
+  width: 100%;
+  height: 41px;
+  padding: 0 11px;
+  border: 1px solid var(--ef-border);
+  border-radius: 10px;
+  background-color: #fff;
+  color: var(--ef-ink);
+  font-size: 14px;
+  font-weight: 400;
+}
+.ef-root textarea.ef-body {
+  font-size: 15px;
+  padding: 12px 14px;
+  resize: vertical;
+  height: auto;
+  min-height: 94px;
+  line-height: 1.7;
+  border-radius: 12px;
+  background: #fafcf9;
+}
+.ef-root :is(input, textarea)::placeholder {
+  color: #72837b;
+  opacity: 1;
+}
+.ef-root :is(input:not([type='checkbox']), select, textarea):focus {
+  outline: 0;
+  border-color: #41896f;
+  background-color: white;
+  box-shadow: 0 0 0 3px #1a795011;
+}
+.ef-root button:focus-visible {
+  outline: 2px solid var(--ef-green);
+  outline-offset: 2px;
+}
+.ef-root svg {
+  flex: none;
+}
+.ef-root label,
+.ef-related p {
+  display: grid;
+  min-width: 0;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #435d52;
+}
+.ef-root p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.ef-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(160px, 0.8fr) minmax(128px, 0.6fr);
+  gap: 12px;
+}
+.ef-control {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+.ef-control > :is(svg, span) {
+  pointer-events: none;
+  position: absolute;
+  color: var(--ef-dim);
+}
+.ef-control > svg:first-child {
+  left: 11px;
+}
+.ef-control > :last-child {
+  right: 11px;
+  font-size: 12px;
+}
+.ef-control select {
+  appearance: none;
+  padding: 0 31px 0 34px;
+  text-overflow: ellipsis;
+}
+.ef-control input[type='number'] {
+  padding: 0 38px 0 33px;
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+.ef-control input::-webkit-inner-spin-button,
+.ef-control input::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}
+.ef-root input[type='date'] {
+  font-variant-numeric: tabular-nums;
+  padding-right: 8px;
+}
+.ef-root input[type='date']::-webkit-date-and-time-value {
+  text-align: left;
+}
+.ef-root input[type='date']::-webkit-calendar-picker-indicator {
+  opacity: 0.65;
+  cursor: pointer;
+  margin-left: 0;
+}
+.ef-quick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  align-items: center;
+}
+.ef-quick button {
+  padding: 5px 10px;
+  background-color: #f2f6f2;
+  border: 1px solid transparent;
+  color: #4a6157;
+  font-size: 13px;
+  min-height: 31px;
+  border-radius: 17px;
+}
+.ef-quick button:hover,
+.ef-actions .ef-expand:hover,
+.ef-actions .ef-cancel:hover {
+  color: var(--ef-green);
+  background: #e8f3ea;
+}
+.ef-quick .ef-create {
+  color: var(--ef-green);
+  background: #fff;
+  border: 1px dashed #a9c8b8;
+}
+.ef-quick .ef-create[aria-expanded='true'] svg,
+.ef-expand[aria-expanded='true'] svg {
+  transform: rotate(180deg);
+}
+.ef-quick .ef-create[aria-expanded='true'] svg {
+  transform: rotate(45deg);
+}
+.ef-quick button[aria-pressed='true'] {
+  color: #0f5d45;
+  background-color: #e1f3e8;
+  border-color: #9ecbb8;
+}
+.ef-plan {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px;
+  background: #eff7f1;
+  border-radius: 10px;
+  color: var(--ef-green);
+  font-size: 13px;
+  line-height: 1.65;
+}
+.ef-plan p {
+  flex: 1 1 145px;
+}
+.ef-plan b {
+  display: block;
+  font-weight: 600;
+}
+.ef-plan svg {
+  margin-top: 3px;
+}
+.ef-plan label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 25px;
+  cursor: pointer;
+}
+.ef-plan input {
+  accent-color: var(--ef-green);
+}
+.ef-new,
+.ef-more {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding: 13px;
+  gap: 12px;
+  background: #f6f9f6;
+  border-radius: 12px;
+}
+.ef-new p {
+  grid-column: 1/-1;
+  color: var(--ef-green);
+  font-size: 13px;
+}
+.ef-more {
+  grid-template-columns: minmax(0, 1fr);
+  padding: 0;
+  background: none;
+}
+.ef-related p {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: 7px;
+}
+.ef-related p span {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--ef-dim);
+}
+.ef-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.ef-actions button {
+  min-height: 40px;
+  padding: 0 13px;
+}
+.ef-actions .ef-expand {
+  color: var(--ef-dim);
+  margin-right: auto;
+  padding-inline: 5px;
+}
+.ef-actions .ef-save {
+  color: white;
+  background-color: var(--ef-green);
+  font-weight: 600;
+  padding-inline: 19px;
+  border-radius: 11px;
+}
+.ef-actions .ef-save:hover {
+  background-color: #10553f;
+}
+.ef-error {
+  color: #a33b29;
+  font-size: 13px;
+}
+.ef-compact .ef-fields {
+  gap: 12px;
+}
+@container entryform (max-width: 470px) {
+  .ef-main {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 10px;
+  }
+  .ef-main .ef-primary {
+    grid-column: 1/-1;
+  }
+  .ef-new {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ef-main input[type='date'] {
+    padding-inline: 6px;
+    font-size: 13px;
+  }
+  .ef-actions .ef-save {
+    padding-inline: 13px;
+  }
+  .ef-actions .ef-cancel {
+    padding-inline: 7px;
+  }
+}
+@container entryform (max-width: 315px) {
+  .ef-control:has(input[type='number']) > svg {
+    display: none;
+  }
+  .ef-control input[type='number'] {
+    padding-left: 9px;
+  }
+  .ef-quick {
+    gap: 5px;
+  }
+  .ef-quick button {
+    padding-inline: 8px;
+  }
+  .ef-actions {
+    gap: 4px;
+  }
+}
+@media (pointer: coarse) {
+  .ef-fields :is(input:not([type='checkbox']), select, textarea.ef-body) {
+    font-size: 16px;
+    min-height: 44px;
+  }
+  .ef-fields textarea.ef-body {
+    min-height: 94px;
+  }
+  .ef-quick button {
+    min-height: 37px;
+  }
+  .ef-actions button {
+    min-height: 44px;
+  }
+}

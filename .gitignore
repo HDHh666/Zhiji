@@ -1,0 +1,13 @@
+node_modules/
+dist/
+tmp/
+*.log
+*.tsbuildinfo
+server/target/
+server/.local/
+server/src/main/resources/static/
+.runtime/
+.env
+*.pid
+*.local
+**/*.class

@@ -1,0 +1,76 @@
+.auth {
+  --el-color-primary: #17664f;
+  --el-border-radius-base: 11px;
+  --el-border-color: #d5e0d8;
+  --el-text-color-regular: #19372d;
+  --el-text-color-placeholder: #74877c;
+}
+.auth .el-input__wrapper {
+  height: 47px;
+  padding-inline: 14px;
+  background: #fcfdfc;
+}
+.auth .el-input__inner {
+  font-size: 14px;
+}
+.account-field {
+  display: grid;
+  gap: 7px;
+  font-weight: 600;
+}
+.auth .switch {
+  text-align: center;
+  font-size: 13px;
+  color: var(--mute);
+  margin-top: 8px;
+}
+.auth .switch button {
+  font-weight: 600;
+}
+.auth .error {
+  margin: 0;
+}
+.loading {
+  min-height: 80vh;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  color: var(--green);
+}
+.account-name {
+  max-width: 108px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  color: var(--mute);
+  font-size: 13px;
+}
+.demo .link {
+  margin-left: auto;
+}
+.side .entry .log-name {
+  max-width: 100%;
+}
+.link.signout {
+  color: #974334;
+}
+.log-actions .link,
+.entry .link,
+.goal {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+@media (max-width: 910px) {
+  .account-name {
+    display: none;
+  }
+}
+@media (max-width: 740px) {
+  .auth .el-input__inner {
+    font-size: 16px;
+  }
+  .auth .el-input__wrapper {
+    height: 44px;
+  }
+}
